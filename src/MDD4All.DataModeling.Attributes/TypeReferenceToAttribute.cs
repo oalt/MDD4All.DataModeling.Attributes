@@ -2,7 +2,7 @@
 
 namespace MDD4All.DataModeling.Attributes
 {
-    [AttributeUsage(AttributeTargets.Property | AttributeTargets.Field)]
+    [AttributeUsage(AttributeTargets.Property | AttributeTargets.Field, AllowMultiple = false)]
     public class TypeReferenceToAttribute : Attribute
     {
         public TypeReferenceToAttribute(Type type) 
